@@ -1,4 +1,5 @@
 ﻿using System.ComponentModel.DataAnnotations;
+using HotelManagementApi.DTOs.RoomDto;
 
 namespace HotelManagementApi.DTOs.GuestDto
 {
@@ -9,9 +10,6 @@ namespace HotelManagementApi.DTOs.GuestDto
         [Required, EmailAddress]
         public string Email { get; set; }
         public List<int>? StaffIds { get; set; }
-
-        public string? RoomNumber { get; set; }
-
-        public string? RoomType { get; set; }
+        public RoomDto.RoomDto ?Room { get; set; }
     }
 }

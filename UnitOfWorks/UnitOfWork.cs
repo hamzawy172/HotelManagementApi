@@ -1,4 +1,5 @@
-﻿using HotelManagementApi.CustomRepos.StaffRepos;
+﻿using HotelManagementApi.CustomRepos.GuestRepos;
+using HotelManagementApi.CustomRepos.StaffRepos;
 using HotelManagementApi.Data;
 using HotelManagementApi.Generic;
 using HotelManagementApi.Models;
@@ -11,13 +12,13 @@ namespace HotelManagementApi.UnitOfWorks
 
         public IStaffRepo Staff { get; }
 
-        public IGenericRepo<Guest> Guest { get; }
+        public IGuestRepo Guest { get; }
 
         public IGenericRepo<Room> Room { get; }
 
         public IGenericRepo<Department> Department { get; }
 
-        public UnitOfWork(MyContext c, IStaffRepo staff, IGenericRepo<Guest> guest, IGenericRepo<Room> room, IGenericRepo<Department> department)
+        public UnitOfWork(MyContext c, IStaffRepo staff, IGuestRepo guest, IGenericRepo<Room> room, IGenericRepo<Department> department)
         {
             this.c = c;
             Staff = staff;

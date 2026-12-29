@@ -1,3 +1,4 @@
+using HotelManagementApi.CustomRepos.GuestRepos;
 using HotelManagementApi.CustomRepos.StaffRepos;
 using HotelManagementApi.Data;
 using HotelManagementApi.Generic;
@@ -18,6 +19,7 @@ builder.Services.AddScoped(typeof(IGenericRepo<>),typeof(GenericRepo<>));
 builder.Services.AddScoped(typeof(IUnitOfWork),typeof(UnitOfWork));
 builder.Services.AddAutoMapper(typeof(Program));
 builder.Services.AddScoped<IStaffRepo, StaffRepo>();
+builder.Services.AddScoped<IGuestRepo, GuestRepo>();
 
 
 var app = builder.Build();

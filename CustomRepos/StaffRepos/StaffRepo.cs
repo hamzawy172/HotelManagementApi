@@ -17,5 +17,9 @@ namespace HotelManagementApi.CustomRepos.StaffRepos
             var data = await c.Staffs.Include(a => a.Department).FirstOrDefaultAsync(a => a.Id == id);
             return data;
         }
+        public async Task<ICollection<Staff>> GetStaffsById(ICollection<int> ids)
+        {
+            return await c.Staffs.Where(e => ids.Contains(e.Id)).ToListAsync();
+        }
     }
 }

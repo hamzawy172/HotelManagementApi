@@ -3,8 +3,9 @@ using HotelManagementApi.Models;
 
 namespace HotelManagementApi.CustomRepos.GuestRepos
 {
-    public interface IGuetRepo : IGenericRepo<Guest>
+    public interface IGuestRepo : IGenericRepo<Guest>
     {
-
+        Task<List<Guest>> GetAllGuestWithRooms();
+        Task<Guest> GetGuestWithRoom(int id);
     }
 }

@@ -10,8 +10,6 @@ namespace HotelManagementApi.DTOs.GuestDto
         public string Email { get; set; }
         public List<int>? StaffIds { get; set; }
 
-        public string? RoomNumber { get; set; }
-
-        public string? RoomType { get; set; }
+        public RoomDto.RoomDto? Room { get; set; }
     }
 }
